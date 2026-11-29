@@ -1,11 +1,9 @@
 {
   "version": 1,
-  "active": [
-    "cloudy"
-  ],
-  "updated_at": "2026-11-28T20:36:38+00:00",
+  "active": [],
+  "updated_at": "2026-11-29T18:05:41+00:00",
   "last_observation": {
-    "weather_code": 1,
-    "observed_at": "2026-11-29T04:30"
+    "weather_code": 0,
+    "observed_at": "2026-11-30T02:00"
   }
 }

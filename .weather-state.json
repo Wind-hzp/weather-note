@@ -1,11 +1,12 @@
 {
   "version": 1,
   "active": [
-    "cloudy"
+    "cloudy",
+    "cold"
   ],
-  "updated_at": "2026-12-08T08:26:30+00:00",
+  "updated_at": "2026-12-08T20:44:26+00:00",
   "last_observation": {
     "weather_code": 3,
-    "observed_at": "2026-12-08T16:15"
+    "observed_at": "2026-12-09T04:30"
   }
 }
